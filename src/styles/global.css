@@ -347,3 +347,17 @@ p { text-wrap: pretty; }
 @media (hover: hover) and (pointer: fine) { .lb .car__btn:hover { background: var(--red); border-color: var(--red); color: var(--ink); } }
 html.lb-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .lb, .lb__track { transition: none; } }
+
+/* dos formas de trabajar con git */
+.gf__tabs { display: inline-flex; border: 1.5px solid var(--ink); border-radius: 999px; padding: 3px; gap: 2px; }
+.gf__tab { min-height: 38px; padding: 0 16px; border: 0; border-radius: 999px; background: transparent; color: var(--ink); font: 700 15px/1 var(--sans); cursor: pointer; transition: background-color 160ms ease, color 160ms ease; }
+.gf__tab[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+@media (hover: hover) and (pointer: fine) { .gf__tab[aria-selected="false"]:hover { background: color-mix(in oklab, var(--red) 30%, transparent); } }
+.gf[data-view="ghflow"] .gf__keys { visibility: hidden; }
+.gf__note { margin: 0; padding: 16px 18px 0; max-width: 76ch; color: var(--ink-2); }
+.gf__note b { color: var(--ink); }
+.gf .ci__box { fill: var(--paper); stroke: var(--purple-deep); stroke-width: 2.5; }
+.gf .ci__ok { fill: none; stroke: var(--purple-deep); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.gf .ci__t { font: 700 15px var(--sans); fill: var(--purple-deep); }
+.gf .cd { stroke-dasharray: 2 10; }
+@media (max-width: 860px) { .gf[data-view="ghflow"] .gf__keys { display: none; } }
