@@ -13,7 +13,7 @@
 
   <div class="gf__view" role="tabpanel" id="view-gitflow" aria-labelledby="tab-gitflow">
     <p class="gf__note"><b>En los proyectos de la UPV.</b> Varias personas y entregas por sprint: main siempre estable, develop para integrar y una rama por feature, release o hotfix. Toca una rama para seguirla.</p>
-    <div class="gf__scroll">
+    <div class="gf__scroll" tabindex="0" role="region" aria-label="Diagrama GitFlow, desliza para verlo entero">
     <svg viewBox="0 0 960 300" role="img" aria-label="Diagrama GitFlow: develop sale de main; una rama feature se integra en develop; de develop sale release 1.0, que entra en main como v1.0 y vuelve a develop; un hotfix sale de main, entra como v1.0.1 y vuelve a develop.">
       <g class="lane" data-l="main"><text class="lbl" x="0" y="55">main</text><path d="M120 50H940" stroke="#4b3576"/></g>
       <g class="lane" data-l="hotfix"><text class="lbl" x="0" y="105">hotfix</text>
@@ -40,7 +40,7 @@
 
   <div class="gf__view" role="tabpanel" id="view-ghflow" aria-labelledby="tab-ghflow" hidden>
     <p class="gf__note"><b>En este portfolio.</b> Una rama corta por cambio y un pull request. GitHub comprueba solo que la web compila (CI) y, al aceptarlo, la publica sola (CD).</p>
-    <div class="gf__scroll">
+    <div class="gf__scroll" tabindex="0" role="region" aria-label="Diagrama GitHub Flow, desliza para verlo entero">
     <svg viewBox="0 0 960 300" role="img" aria-label="Diagrama GitHub Flow con CI/CD: una rama sale de main con tres commits; al abrir el pull request, la integración continua compila la web y da el visto bueno; la rama se fusiona en main y el despliegue continuo publica la web en GitHub Pages.">
       <g class="lane"><text class="lbl" x="0" y="55">main</text><path d="M120 50H940" stroke="#4b3576"/>
         <circle cx="160" cy="50" r="8" stroke="#4b3576"/><circle cx="600" cy="50" r="8" stroke="#4b3576"/>

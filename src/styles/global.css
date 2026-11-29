@@ -11,6 +11,7 @@
   --ink-2: #4a3a52;
   --red: #f15060;          /* tinta Bright Red */
   --red-text: #c22740;     /* rojo para texto pequeño, 4.9:1 sobre papel */
+  --red-big: #e84458;      /* rojo para titulares, 3.3:1 sobre papel */
   --purple: #765ba7;       /* tinta Purple */
   --purple-deep: #4b3576;
   --rule: color-mix(in oklab, var(--ink) 22%, transparent);
@@ -85,7 +86,7 @@ p { text-wrap: pretty; }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
 .hero h1 { font-weight: 900; font-size: clamp(3rem, 7.4vw, 6rem); line-height: .9; letter-spacing: -.04em; }
 .hero h1 .ink2 { display: block; }
-.hero h1 .l2 { color: var(--red); }
+.hero h1 .l2 { color: var(--red-big); }
 .hero h1 .l2::after { color: var(--purple); }
 .hero__who { margin: 32px 0 0; max-width: 34ch; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.5; color: var(--ink-2); }
 .hero__who b { color: var(--ink); font-weight: 700; }
@@ -153,6 +154,7 @@ p { text-wrap: pretty; }
 .gf__key { font: 400 13px/1 var(--mono); min-height: 36px; padding: 0 12px; border: 1.5px solid var(--ink); border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; transition: background-color 150ms ease, color 150ms ease, transform 120ms var(--ease-out); }
 .gf__key:active { transform: scale(.96); }
 .gf__key[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.gf__scroll:focus-visible { outline-offset: -3px; }
 .gf__scroll { overflow-x: auto; padding: 18px 12px 12px; scrollbar-width: thin; }
 .gf svg { display: block; width: 100%; min-width: 760px; height: auto; }
 .gf .lane { transition: opacity 180ms ease; }

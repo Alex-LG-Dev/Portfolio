@@ -5,4 +5,6 @@ import { defineConfig } from "astro/config";
 export default defineConfig({
   site: "https://alex-lg-dev.github.io",
   base: "/Portfolio",
+  // CSS dentro del HTML: la página pinta sin esperar a otra petición
+  build: { inlineStylesheets: "always" },
 });
