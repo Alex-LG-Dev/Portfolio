@@ -11,6 +11,7 @@
   --ink-2: #4a3a52;
   --red: #f15060;          /* tinta Bright Red */
   --red-text: #c22740;     /* rojo para texto pequeño, 4.9:1 sobre papel */
+  --red-big: #e84458;      /* rojo para titulares, 3.3:1 sobre papel */
   --purple: #765ba7;       /* tinta Purple */
   --purple-deep: #4b3576;
   --rule: color-mix(in oklab, var(--ink) 22%, transparent);
@@ -85,7 +86,7 @@ p { text-wrap: pretty; }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
 .hero h1 { font-weight: 900; font-size: clamp(3rem, 7.4vw, 6rem); line-height: .9; letter-spacing: -.04em; }
 .hero h1 .ink2 { display: block; }
-.hero h1 .l2 { color: var(--red); }
+.hero h1 .l2 { color: var(--red-big); }
 .hero h1 .l2::after { color: var(--purple); }
 .hero__who { margin: 32px 0 0; max-width: 34ch; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.5; color: var(--ink-2); }
 .hero__who b { color: var(--ink); font-weight: 700; }
@@ -153,6 +154,7 @@ p { text-wrap: pretty; }
 .gf__key { font: 400 13px/1 var(--mono); min-height: 36px; padding: 0 12px; border: 1.5px solid var(--ink); border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; transition: background-color 150ms ease, color 150ms ease, transform 120ms var(--ease-out); }
 .gf__key:active { transform: scale(.96); }
 .gf__key[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.gf__scroll:focus-visible { outline-offset: -3px; }
 .gf__scroll { overflow-x: auto; padding: 18px 12px 12px; scrollbar-width: thin; }
 .gf svg { display: block; width: 100%; min-width: 760px; height: auto; }
 .gf .lane { transition: opacity 180ms ease; }
@@ -347,3 +349,29 @@ p { text-wrap: pretty; }
 @media (hover: hover) and (pointer: fine) { .lb .car__btn:hover { background: var(--red); border-color: var(--red); color: var(--ink); } }
 html.lb-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .lb, .lb__track { transition: none; } }
+
+/* dos formas de trabajar con git */
+.gf__tabs { display: inline-flex; border: 1.5px solid var(--ink); border-radius: 999px; padding: 3px; gap: 2px; }
+.gf__tab { min-height: 38px; padding: 0 16px; border: 0; border-radius: 999px; background: transparent; color: var(--ink); font: 700 15px/1 var(--sans); cursor: pointer; transition: background-color 160ms ease, color 160ms ease; }
+.gf__tab[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+@media (hover: hover) and (pointer: fine) { .gf__tab[aria-selected="false"]:hover { background: color-mix(in oklab, var(--red) 30%, transparent); } }
+.gf[data-view="ghflow"] .gf__keys { visibility: hidden; }
+.gf__note { margin: 0; padding: 16px 18px 0; max-width: 76ch; color: var(--ink-2); }
+.gf__note b { color: var(--ink); }
+.gf .ci__box { fill: var(--paper); stroke: var(--purple-deep); stroke-width: 2.5; }
+.gf .ci__ok { fill: none; stroke: var(--purple-deep); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.gf .ci__t { font: 700 15px var(--sans); fill: var(--purple-deep); }
+.gf .cd { stroke-dasharray: 2 10; }
+@media (max-width: 860px) { .gf[data-view="ghflow"] .gf__keys { display: none; } }
+
+/* aficiones */
+.hob__t { margin-top: clamp(56px, 8vw, 96px); font-weight: 900; font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1; letter-spacing: -.03em; }
+.hob { margin: 24px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1.5px solid var(--ink); }
+.hob li { display: grid; gap: 14px; align-content: start; padding: 24px 24px 8px; }
+.hob li:first-child { padding-left: 0; }
+.hob li + li { border-left: 1.5px solid var(--rule); }
+.hob svg { width: 32px; height: 32px; fill: none; stroke: var(--red-text); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.hob b { display: block; font-size: 19px; font-weight: 800; line-height: 1.25; letter-spacing: -.01em; }
+.hob span { display: block; margin-top: 6px; line-height: 1.5; color: var(--ink-2); max-width: 32ch; }
+@media (max-width: 900px) { .hob { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hob li:nth-child(3) { padding-left: 0; border-left: 0; } .hob li:nth-child(n+3) { border-top: 1.5px solid var(--rule); } }
+@media (max-width: 520px) { .hob { grid-template-columns: 1fr; } .hob li, .hob li:nth-child(3) { padding: 20px 0; border-left: 0; grid-template-columns: 32px 1fr; } .hob li + li { border-left: 0; border-top: 1.5px solid var(--rule); } }

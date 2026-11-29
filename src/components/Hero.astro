@@ -12,9 +12,9 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
         </div>
       </div>
       <div class="sheets">
-        <a class="sheet" href="#p-hades"><div class="duo"><img src={`${base}img/hades-juego.webp`} alt="Hades Journey: Alástor en el Tártaro" width="1200" height="760" fetchpriority="high"></div><figcaption>Hades Journey</figcaption></a>
-        <a class="sheet" href="#p-pillsense"><div class="duo"><img src={`${base}img/pill-cuidador.webp`} alt="PillSense: app del cuidador" width="1200" height="760"></div><figcaption>PillSense</figcaption></a>
-        <a class="sheet" href="#p-tapiceria"><div class="duo"><img src={`${base}img/tap-inicio.webp`} alt="Tapicería Elvira: portada del prototipo" width="1200" height="760"></div><figcaption>Tapicería Elvira</figcaption></a>
+        <a class="sheet" href="#p-hades"><div class="duo"><img src={`${base}img/hades-juego.webp`} srcset={`${base}img/hades-juego-600.webp 600w, ${base}img/hades-juego.webp 1200w`} sizes="(max-width: 860px) 70vw, 34vw" alt="Hades Journey: Alástor en el Tártaro" width="1200" height="760" fetchpriority="high"></div><figcaption>Hades Journey</figcaption></a>
+        <a class="sheet" href="#p-pillsense"><div class="duo"><img src={`${base}img/pill-cuidador.webp`} srcset={`${base}img/pill-cuidador-600.webp 600w, ${base}img/pill-cuidador.webp 1200w`} sizes="(max-width: 860px) 70vw, 34vw" alt="PillSense: app del cuidador" width="1200" height="760"></div><figcaption>PillSense</figcaption></a>
+        <a class="sheet" href="#p-tapiceria"><div class="duo"><img src={`${base}img/tap-inicio.webp`} srcset={`${base}img/tap-inicio-600.webp 600w, ${base}img/tap-inicio.webp 1200w`} sizes="(max-width: 860px) 70vw, 34vw" alt="Tapicería Elvira: portada del prototipo" width="1200" height="760"></div><figcaption>Tapicería Elvira</figcaption></a>
       </div>
     </div>
   </section>

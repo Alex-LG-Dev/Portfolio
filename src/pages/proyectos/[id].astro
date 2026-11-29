@@ -34,7 +34,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 
     <div class="wrap case__media">
       {p.slides.length > 0 ? (
-        <Carousel slides={p.slides} label={p.name} />
+        <Carousel slides={p.slides} label={p.name} eager />
       ) : (
         <div class="print print--wip" role="img" aria-label={`${p.name}: capturas en camino`}>
           <p class="wip" aria-hidden="true"><span>IN</span><span>PROGRESS</span></p>
